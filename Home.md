@@ -1,4 +1,4 @@
-# Welcome to the Random Name GEnerator wiki!
+# Random Name GEnerator
 
 [![NPM Version](https://img.shields.io/npm/v/rand-name-gen)](https://img.shields.io/npm/v/rand-name-gen)
 [![license: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
